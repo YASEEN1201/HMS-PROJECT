@@ -1,0 +1,35 @@
+2025-12-23T14:04:45.940+05:30  INFO 26264 --- [HMS] [restartedMain] com.codegnan.HmsApplication              : Starting HmsApplication using Java 21.0.9 with PID 26264 (C:\SpringBootSts\HMS\target\classes started by yasee in C:\SpringBootSts\HMS)
+2025-12-23T14:04:45.956+05:30 DEBUG 26264 --- [HMS] [restartedMain] com.codegnan.HmsApplication              : Running with Spring Boot v4.0.0, Spring v7.0.1
+2025-12-23T14:04:45.959+05:30  INFO 26264 --- [HMS] [restartedMain] com.codegnan.HmsApplication              : No active profile set, falling back to 1 default profile: "default"
+2025-12-23T14:04:46.119+05:30  INFO 26264 --- [HMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-23T14:04:46.121+05:30  INFO 26264 --- [HMS] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-23T14:04:47.551+05:30  INFO 26264 --- [HMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-23T14:04:47.653+05:30  INFO 26264 --- [HMS] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 89 ms. Found 4 JPA repository interfaces.
+2025-12-23T14:04:48.428+05:30  INFO 26264 --- [HMS] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8083 (http)
+2025-12-23T14:04:48.453+05:30  INFO 26264 --- [HMS] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-23T14:04:48.455+05:30  INFO 26264 --- [HMS] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-12-23T14:04:48.537+05:30  INFO 26264 --- [HMS] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2414 ms
+2025-12-23T14:04:48.748+05:30  INFO 26264 --- [HMS] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-23T14:04:48.843+05:30  INFO 26264 --- [HMS] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 7.1.8.Final
+2025-12-23T14:04:49.627+05:30  INFO 26264 --- [HMS] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-23T14:04:49.682+05:30  INFO 26264 --- [HMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-23T14:04:50.124+05:30  INFO 26264 --- [HMS] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2fd211a8
+2025-12-23T14:04:50.128+05:30  INFO 26264 --- [HMS] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-23T14:04:50.314+05:30  INFO 26264 --- [HMS] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/HMS?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.43
+	Default catalog/schema: HMS/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DatasourceConnectionProviderImpl
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-23T14:04:51.852+05:30  INFO 26264 --- [HMS] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-23T14:04:52.080+05:30  INFO 26264 --- [HMS] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-23T14:04:52.209+05:30  INFO 26264 --- [HMS] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-12-23T14:04:52.780+05:30  WARN 26264 --- [HMS] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-23T14:04:53.486+05:30  INFO 26264 --- [HMS] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8083 (http) with context path '/'
+2025-12-23T14:04:53.494+05:30  INFO 26264 --- [HMS] [restartedMain] com.codegnan.HmsApplication              : Started HmsApplication in 8.67 seconds (process running for 10.516)
